@@ -23,8 +23,17 @@ Binary outcome: converted (True/False). Additional features: total ads seen, mos
 
 ## Dashboard Preview
 
-### Tableau Dashboard
-![Dashboard](screenshots/dashboard.png)
+### Full Dashboard
+<img width="1911" height="1066" alt="image" src="https://github.com/user-attachments/assets/1eb6651f-e925-4ae9-85c8-241273aaf468" />
+
+### Ad vs Control: Conversion Rate
+<img width="553" height="783" alt="image" src="https://github.com/user-attachments/assets/f3373263-b5c8-4331-9d83-6742a0c93d7a" />
+
+### Conversion Rate by Day of Week
+<img width="1038" height="783" alt="image" src="https://github.com/user-attachments/assets/c88bd999-437c-4d2c-8410-0da9e2f3ded2" />
+
+### Conversion Rate by Ad Exposure
+<img width="578" height="785" alt="image" src="https://github.com/user-attachments/assets/e858c679-7873-4f8a-b64d-485eafa83e2a" />
 
 ## Project Structure
 
